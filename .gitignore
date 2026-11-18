@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.zip
+*.log
+*.pyc
+__pycache__/
+.venv/
+.pytest_cache/
+review/
+private-local/
